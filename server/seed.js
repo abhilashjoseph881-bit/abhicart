@@ -90,13 +90,13 @@ const seedData = async () => {
     await User.create([
       {
         name: "Demo Customer",
-        email: "demo@AbhiCart.com",
+        email: "demo@abhicart.com",
         password: "password123",
         role: "customer",
       },
       {
         name: "Admin User",
-        email: "admin@AbhiCart.com",
+        email: "admin@abhicart.com",
         password: "password123",
         role: "admin",
       },
