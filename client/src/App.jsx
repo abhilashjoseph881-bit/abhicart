@@ -9,7 +9,7 @@ import LoginPage from "./pages/LoginPage";
 import CartPage from "./pages/CartPage";
 import OrdersPage from "./pages/OrderPage";
 import AdminPage from "./pages/AdminPage";
-import WishlistPage from "./pages/WishlistPage";
+import WishlistPage from "./pages/WishListPage";
 
 export default function App() {
   return (
