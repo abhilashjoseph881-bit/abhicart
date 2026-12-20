@@ -158,7 +158,7 @@ export default function LoginPage() {
             type="button"
             className="btn"
             onClick={() =>
-              login("demo@AbhiCart.com", "password123").then(() => navigate("/"))
+              login("demo@abhicart.com", "password123").then(() => navigate("/"))
             }
           >
             Demo Customer
@@ -167,7 +167,7 @@ export default function LoginPage() {
             type="button"
             className="btn"
             onClick={() =>
-              login("admin@AbhiCart.com", "password123").then(() => navigate("/admin"))
+              login("admin@abhicart.com", "password123").then(() => navigate("/admin"))
             }
           >
             Demo Admin
